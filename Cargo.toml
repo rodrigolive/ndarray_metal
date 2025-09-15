@@ -1,0 +1,20 @@
+[package]
+name = "ndarray_metal"
+version = "0.1.0"
+edition = "2021"
+authors = ["Rodrigo Gonzalez"]
+license = "MIT"
+description = "Minimal ndarray-like Array2<f32> for macOS using Metal (objc2-metal)"
+readme = "README.md"
+keywords = ["ndarray", "metal", "gpu", "macos"]
+categories = ["science", "graphics", "wasm", "os::macos-apis"]
+
+[package.metadata]
+documentation = ""
+repository = ""
+
+[dependencies]
+lazy_static = "1.4"
+objc2 = "0.6"
+objc2-foundation = "0.3"
+objc2-metal = "0.3"
